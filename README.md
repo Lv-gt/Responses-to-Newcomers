@@ -1,5 +1,5 @@
 # Responses to Newcomers amid the Rise of Generative AI: From First Pull Requests to Subsequent Contributions
 
-Study code, repository statistics, coding inputs and labels, and manual validation materials. Individual PR histories and model inputs are excluded.
+This replication package contains the data collection and analysis code, statistics for 718 GitHub repositories, and rules for identifying coding agent use.
 
-Analysis labels incorporate human review of Luna coding. Potential credentials are masked. GitHub records may identify contributors.
+It also includes the response texts and coding prompt, Luna labels incorporating human review, and materials from the 150-response annotation study and the manual assessment of 100 T3 responses.
