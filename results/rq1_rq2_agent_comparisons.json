@@ -1,0 +1,181 @@
+{
+  "reach": {
+    "all_repos": {
+      "outcome": "H",
+      "term": "recent",
+      "n": 266584,
+      "requested_n": 266584,
+      "repos": 718,
+      "outcome_mean": 0.6894149686402785,
+      "raw_difference": null,
+      "coefficient": -0.102492732050559,
+      "standard_error": 0.007575446950273788,
+      "CI95_low": -0.11736544106080381,
+      "CI95_high": -0.0876200230403142,
+      "p": 2.6096337948377785e-37,
+      "FE_rank": 718,
+      "model_status": "ok"
+    },
+    "excluding_identified_agent": {
+      "outcome": "H",
+      "term": "recent",
+      "n": 258545,
+      "requested_n": 258545,
+      "repos": 718,
+      "outcome_mean": 0.6951169042139667,
+      "raw_difference": null,
+      "coefficient": -0.0954828004396173,
+      "standard_error": 0.0074399844231853,
+      "CI95_low": -0.11008955883857748,
+      "CI95_high": -0.08087604204065711,
+      "p": 4.375177915317768e-34,
+      "FE_rank": 718,
+      "model_status": "ok"
+    }
+  },
+  "tech": {
+    "0": {
+      "eligible": 82486,
+      "positive": 47122,
+      "pct": 57.12727008219577
+    },
+    "1": {
+      "eligible": 4068,
+      "positive": 2383,
+      "pct": 58.57915437561455
+    },
+    "adjusted": {
+      "outcome": "tech",
+      "term": "agent",
+      "n": 86525,
+      "requested_n": 86554,
+      "repos": 716,
+      "outcome_mean": 0.571973418087258,
+      "raw_difference": 0.014650803771361187,
+      "coefficient": 0.023054791608517696,
+      "standard_error": 0.009173484790492611,
+      "CI95_low": 0.005044604739647133,
+      "CI95_high": 0.041064978477388256,
+      "p": 0.012182997484171839,
+      "FE_rank": 4781,
+      "model_status": "ok",
+      "p_BH": 0.0304574937104296
+    }
+  },
+  "social": {
+    "0": {
+      "eligible": 82486,
+      "positive": 32375,
+      "pct": 39.24908469316005
+    },
+    "1": {
+      "eligible": 4068,
+      "positive": 1615,
+      "pct": 39.700098328416914
+    },
+    "adjusted": {
+      "outcome": "social",
+      "term": "agent",
+      "n": 86525,
+      "requested_n": 86554,
+      "repos": 716,
+      "outcome_mean": 0.3926726379659058,
+      "raw_difference": 0.004386249212875393,
+      "coefficient": -0.006313251522930425,
+      "standard_error": 0.007984441713403723,
+      "CI95_low": -0.021989005130876843,
+      "CI95_high": 0.00936250208501599,
+      "p": 0.42938465982250795,
+      "FE_rank": 4781,
+      "model_status": "ok",
+      "p_BH": 0.42938465982250795
+    }
+  },
+  "process": {
+    "0": {
+      "eligible": 82486,
+      "positive": 21653,
+      "pct": 26.25051523894964
+    },
+    "1": {
+      "eligible": 4068,
+      "positive": 1215,
+      "pct": 29.867256637168143
+    },
+    "adjusted": {
+      "outcome": "process",
+      "term": "agent",
+      "n": 86525,
+      "requested_n": 86554,
+      "repos": 716,
+      "outcome_mean": 0.2642010979485698,
+      "raw_difference": 0.03624873308773097,
+      "coefficient": 0.04081362193965713,
+      "standard_error": 0.00863077634286037,
+      "CI95_low": 0.023868927714029556,
+      "CI95_high": 0.05775831616528471,
+      "p": 2.7207224242590045e-06,
+      "FE_rank": 4781,
+      "model_status": "ok",
+      "p_BH": 1.3603612121295022e-05
+    }
+  },
+  "G_T": {
+    "0": {
+      "eligible": 24609,
+      "positive": 16933,
+      "pct": 68.8081596164005
+    },
+    "1": {
+      "eligible": 2584,
+      "positive": 1827,
+      "pct": 70.70433436532507
+    },
+    "adjusted": {
+      "outcome": "G_T",
+      "term": "agent",
+      "n": 27193,
+      "requested_n": 27193,
+      "repos": 602,
+      "outcome_mean": 0.6898834258816607,
+      "raw_difference": 0.01896174748924573,
+      "coefficient": 0.019727047268751716,
+      "standard_error": 0.011372775457717607,
+      "CI95_low": -0.0026081627314236376,
+      "CI95_high": 0.04206225726892707,
+      "p": 0.0833270172902464,
+      "FE_rank": 2102,
+      "model_status": "ok",
+      "p_BH": 0.13887836215041066
+    }
+  },
+  "auto_only_T": {
+    "0": {
+      "eligible": 59309,
+      "positive": 12202,
+      "pct": 20.57360602943904
+    },
+    "1": {
+      "eligible": 3659,
+      "positive": 1276,
+      "pct": 34.87291609729434
+    },
+    "adjusted": {
+      "outcome": "auto_only_T",
+      "term": "agent",
+      "n": 62968,
+      "requested_n": 62968,
+      "repos": 715,
+      "outcome_mean": 0.21404522932283065,
+      "raw_difference": 0.14299310067855303,
+      "coefficient": 0.006256577995393457,
+      "standard_error": 0.007280732847478401,
+      "CI95_low": -0.008037626826270163,
+      "CI95_high": 0.020550782817057075,
+      "p": 0.3904449350628053,
+      "FE_rank": 4560,
+      "model_status": "ok",
+      "p_BH": 0.42938465982250795
+    }
+  }
+}

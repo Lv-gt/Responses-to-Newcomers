@@ -1,0 +1,11 @@
+﻿level,period,scheme,configuration,newcomers,n,percent,only_U
+cohort,historical,config5,1,117950,14408,12.21534548537516,198
+cohort,historical,config5,2,117950,14866,12.60364561254769,
+cohort,historical,config5,3,117950,394,0.3340398473929631,
+cohort,historical,config5,4,117950,87671,74.32895294616362,
+cohort,historical,config5,5,117950,611,0.5180161085205596,
+cohort,recent,config5,1,148634,20806,13.998143089737207,2148
+cohort,recent,config5,2,148634,21997,14.799440235746868,
+cohort,recent,config5,3,148634,10326,6.947266439710968,
+cohort,recent,config5,4,148634,76262,51.30858350041041,
+cohort,recent,config5,5,148634,19243,12.946566734394553,
